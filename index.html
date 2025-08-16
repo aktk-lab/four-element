@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>四大元素カードゲーム</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        #game {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        .hand, .board {
+            display: flex;
+            margin: 10px;
+        }
+        .card {
+            width: 100px;
+            height: 150px;
+            margin: 5px;
+            background: #444;
+            border: 2px solid #aaa;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: scale(1.1);
+        }
+        .lane {
+            width: 120px;
+            height: 180px;
+            margin: 5px;
+            border: 2px dashed #666;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .lane.highlight {
+            border-color: yellow;
+        }
+        #log {
+            margin-top: 20px;
+            background: #111;
+            padding: 10px;
+            width: 80%;
+            max-height: 200px;
+            overflow-y: auto;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div id="game">
+        <h1>四大元素カードゲーム</h1>
+        <div id="player-hand" class="hand"></div>
+        <div id="board">
+            <div id="lanes" class="board"></div>
+        </div>
+        <button id="end-turn">ターン終了</button>
+        <div id="log"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
